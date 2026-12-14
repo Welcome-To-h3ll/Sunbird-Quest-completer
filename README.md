@@ -1,2 +1,3 @@
-# Sunbird-Quest-completer
-A sunbird plugin that auto completes discord quests
+# Sunbird Quest Completer
+A badly made sunbird plugin that auto completes discord quests.
+Made with AI.
